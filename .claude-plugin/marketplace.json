@@ -1,0 +1,14 @@
+{
+  "name": "claude-salty",
+  "owner": {
+    "name": "Stephen Punak",
+    "url": "https://github.com/StevePunak"
+  },
+  "plugins": [
+    {
+      "name": "salty",
+      "source": "./",
+      "description": "Runtime saltiness dial for chat replies (/salty high|normal|none), configurable term of address, plus a re-inject hook that keeps the register from drifting sterile over long sessions."
+    }
+  ]
+}

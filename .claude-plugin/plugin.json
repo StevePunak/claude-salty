@@ -1,0 +1,11 @@
+{
+  "name": "salty",
+  "version": "1.0.0",
+  "description": "A runtime dial for casual profanity in Claude's chat replies. /salty high|normal|none, a configurable term of address, and a hook that re-injects the tone directive to fight register-drift over long sessions.",
+  "author": {
+    "name": "Stephen Punak",
+    "url": "https://github.com/StevePunak"
+  },
+  "homepage": "https://github.com/StevePunak/claude-salty",
+  "keywords": ["tone", "personality", "profanity", "fun"]
+}
